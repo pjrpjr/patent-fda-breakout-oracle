@@ -1,0 +1,10 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+  commandFunction: |-
+    () => ({
+      command: "uvx",
+      args: ["--from", "git+https://github.com/pjrpjr/patent-fda-breakout-oracle", "patent-fda-mcp"]
+    })

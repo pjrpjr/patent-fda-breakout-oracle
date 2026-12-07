@@ -45,6 +45,7 @@ if str(_REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(_REPO_ROOT))
 
 from patent_fda_breakout.net_utils import fetch_text
+from patent_fda_breakout.patent_intel import extract_patent_intelligence
 
 CARD_ID = "CARD_07_PATENT_DESIGN_AROUND"
 DEFAULT_PATENT_IDS: tuple[str, ...] = ("US8387612B2", "US7858662B2", "EP1000000B1")
@@ -1576,6 +1577,7 @@ def analyze_patent_live(patent_id: str, doe_margin: float = 0.25) -> dict[str, A
     indep_count = sum(1 for c in parsed["claims"] if not c["is_dependent"])
     dep_count = claims_parsed - indep_count
 
+    intel = extract_patent_intelligence(html_text, parsed["patent_id"])
     core = {
         "ok": bool(
             all_verified
@@ -1599,6 +1601,7 @@ def analyze_patent_live(patent_id: str, doe_margin: float = 0.25) -> dict[str, A
         "doe_margin": doe_margin,
         "design_around_alternatives": verified_alternatives,
         "primary_verification": primary_verif,
+        "patent_intelligence": intel,
     }
     return {
         **core,

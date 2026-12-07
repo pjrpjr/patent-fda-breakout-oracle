@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Optional, Sequence
 
 from patent_fda_breakout.breakout_engine import run_f08_breakout_engine
+from patent_fda_breakout.mcp_server import main as mcp_main
 from patent_fda_breakout.patent_design_around import analyze_patent_live
 
 
@@ -30,7 +31,20 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     p_brk.add_argument("--openfda-limit", type=int, default=100)
     p_brk.add_argument("--out-json", default="", help="Optional output JSON path")
 
+    p_mcp = sub.add_parser("mcp", help="Run Model Context Protocol (MCP) server over stdio or Streamable HTTP")
+    p_mcp.add_argument("--http", metavar="PORT", type=int, default=None, help="Serve Streamable HTTP MCP on host:PORT")
+    p_mcp.add_argument("--host", default="127.0.0.1", help="Bind host for --http mode")
+    p_mcp.add_argument("--list-tools", action="store_true", help="Print MCP tool schemas as JSON and exit")
+
     args = parser.parse_args(argv)
+    if args.cmd == "mcp":
+        mcp_argv: list[str] = []
+        if args.list_tools:
+            mcp_argv.append("--list-tools")
+        if args.http is not None:
+            mcp_argv.extend(["--http", str(args.http), "--host", args.host])
+        return mcp_main(mcp_argv)
+
     if args.cmd == "patent":
         res = analyze_patent_live(args.patent_id, doe_margin=args.doe_margin)
     else:

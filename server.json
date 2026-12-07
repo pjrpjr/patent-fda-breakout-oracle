@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pjrpjr/patent-fda-breakout-oracle",
+  "title": "Patent & FDA Orange Book Breakout Oracle",
+  "description": "Zero-dependency USPTO/EPO claim hitting-set FTO & FDA Orange Book 505(b)(2) cliff MCP server.",
+  "version": "1.1.0",
+  "websiteUrl": "https://pjrpjr.github.io/patent-fda-breakout-oracle/",
+  "repository": {
+    "url": "https://github.com/pjrpjr/patent-fda-breakout-oracle",
+    "source": "github",
+    "id": "1486910522"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/pjrpjr/patent-fda-breakout-oracle:1.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "zero_external_dependencies": true,
+      "tools_count": 4,
+      "tools": [
+        "analyze_patent_design_around",
+        "scan_fda_orange_book_cliffs",
+        "verify_custom_embodiment_fto",
+        "generate_505b2_breakout_dossier"
+      ],
+      "x402_paid_tier1": "https://store-v2.206.189.67.53.sslip.io/card/patent_fda_breakout_oracle_live",
+      "x402_paid_tier2": "https://store-v2.206.189.67.53.sslip.io/card/patent_fda_505b2_breakout_dossier_live"
+    }
+  }
+}

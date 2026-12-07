@@ -1,0 +1,46 @@
+name: Enterprise 505(b)(2) & Paragraph IV Watchlist Inquiry
+description: Request a custom FDA Orange Book cliff monitor, Paragraph IV design-around dossier, or continuous IP watchlist ($1,500-$5,000 / engagement).
+title: "[Enterprise Watchlist] "
+labels: ["enterprise-inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Request a tailored computational 505(b)(2) / Paragraph IV claim-mapping dossier, custom therapeutic-class Orange Book cliff monitor, or private deployment.
+        **Note:** Deliverables provide computational patent claim-element mapping and regulatory cross-references only; registered patent counsel review is required for formal FTO opinions.
+  - type: input
+    id: org
+    attributes:
+      label: Organization / Role
+      placeholder: Generic Pharma BD, CDMO Formulation Team, IP Law Practice
+    validations:
+      required: true
+  - type: input
+    id: targets
+    attributes:
+      label: Target NDA(s), Drug Name(s), or Patent Number(s)
+      placeholder: e.g., NDA 200677 (SIGNIFOR), US8387612B2, or Respiratory Inhaler Portfolio
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Engagement Scope
+      options:
+        - "Custom 505(b)(2) / PIV Single-Asset Dossier ($1,500)"
+        - "Continuous Multi-Asset Portfolio Cliff & PTAB Watchlist ($3,000/qtr)"
+        - "Enterprise Private Deployment + Dedicated x402 API ($5,000)"
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Contact Email (or reach out directly to w5gbs570gu+patentfda@agentmail.to)
+      placeholder: bd@company.com
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Formulation / Device Constraints & Timeline
+      placeholder: Describe dosage form, DOE margin requirements, target jurisdictions (US/EP/WO), or filing horizon.

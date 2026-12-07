@@ -14,13 +14,19 @@ from patent_fda_breakout.patent_design_around import (
     synthesize_design_arounds,
     verify_non_infringement,
 )
+from patent_fda_breakout.patent_intel import (
+    decode_fda_exclusivity_code,
+    extract_patent_intelligence,
+)
 
-__version__ = "1.0.0"
+__version__ = "1.1.0"
 
 __all__ = [
     "__version__",
     "LEGAL_DISCLAIMER",
     "analyze_patent_live",
+    "decode_fda_exclusivity_code",
+    "extract_patent_intelligence",
     "normalize_patent_id",
     "parse_google_patents_html",
     "run_f08_breakout_engine",

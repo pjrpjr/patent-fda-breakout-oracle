@@ -49,6 +49,7 @@ from patent_fda_breakout.fda_orange_book import (  # noqa: E402
     parse_orange_book_date,
     scan_orange_book_live,
 )
+from patent_fda_breakout.patent_intel import decode_fda_exclusivity_code  # noqa: E402
 
 CARD_ID = "CARD_F08_PATENT_FDA_BREAKOUT"
 DEFAULT_MAX_TARGETS = 5
@@ -741,6 +742,7 @@ def build_breakout_target_entry(
             "exclusivity_clear": pathway_info["exclusivity_clear"],
             "max_exclusivity_date": pathway_info["max_exclusivity_date"],
             "max_exclusivity_code": pathway_info["max_exclusivity_code"],
+            "exclusivity_decoded": decode_fda_exclusivity_code(pathway_info["max_exclusivity_code"]),
             "days_to_exclusivity_expiry": pathway_info["days_to_exclusivity_expiry"],
             "max_patent_expire_date": pathway_info["max_patent_expire_date"],
             "days_to_patent_cliff": pathway_info["days_to_patent_cliff"],
@@ -773,6 +775,7 @@ def build_breakout_target_entry(
                 else None
             ),
             "patent_receipt_sha256": patent_analysis.get("receipt_sha256"),
+            "patent_intelligence": patent_analysis.get("patent_intelligence"),
             "not_legal_advice": True,
             "requires_patent_counsel_fto": True,
         }

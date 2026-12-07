@@ -34,7 +34,7 @@ _SAMPLE_PATENT_HTML = """
 
 class TestPatentFdaBreakoutOracle(unittest.TestCase):
     def test_version_and_legal_disclaimer(self) -> None:
-        self.assertEqual(__version__, "1.0.0")
+        self.assertEqual(__version__, "1.1.0")
         self.assertTrue(LEGAL_DISCLAIMER["not_legal_advice"])
         self.assertTrue(LEGAL_DISCLAIMER["requires_patent_counsel_fto"])
 
