@@ -19,7 +19,7 @@ from patent_fda_breakout.patent_intel import (
     extract_patent_intelligence,
 )
 
-__version__ = "1.1.0"
+__version__ = "1.1.1"
 
 __all__ = [
     "__version__",

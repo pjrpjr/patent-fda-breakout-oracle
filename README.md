@@ -21,7 +21,7 @@ Zero-dependency pure Python 3 standard-library engine and Model Context Protocol
 uvx --from git+https://github.com/pjrpjr/patent-fda-breakout-oracle patent-fda-mcp
 
 # Or install CLI + MCP server
-pip install git+https://github.com/pjrpjr/patent-fda-breakout-oracle.git@v1.1.0
+pip install git+https://github.com/pjrpjr/patent-fda-breakout-oracle.git@v1.1.1
 ```
 
 ### Claude Desktop / Cursor / Codex (`mcpServers`)

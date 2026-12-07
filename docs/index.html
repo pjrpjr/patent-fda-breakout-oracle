@@ -87,7 +87,7 @@ pre.out{margin:14px 0 0;background:#10110F;color:#E7F3EC;border-radius:10px;padd
     <a class="brand" href="#top">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5" stroke="#10110F" stroke-width="1.6"/><path d="M7.5 12h9M12 7.5v9" stroke="#118453" stroke-width="1.8" stroke-linecap="round"/></svg>
       <span>Patent-FDA Breakout</span>
-      <span class="brand-tag">v1.1.0 MIT</span>
+      <span class="brand-tag">v1.1.1 MIT</span>
     </a>
     <div class="nav-links">
       <a class="nav-link" href="#cliffs">2026-2028 Cliffs</a>
@@ -127,7 +127,7 @@ pre.out{margin:14px 0 0;background:#10110F;color:#E7F3EC;border-radius:10px;padd
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
           <a class="btn pri" href="#cliffs">Inspect 2026-2028 Cliffs</a>
-          <a class="btn" href="https://github.com/pjrpjr/patent-fda-breakout-oracle/releases" target="_blank" rel="noopener">MIT Release v1.1.0</a>
+          <a class="btn" href="https://github.com/pjrpjr/patent-fda-breakout-oracle/releases" target="_blank" rel="noopener">MIT Release v1.1.1</a>
           <a class="btn" href="mailto:w5gbs570gu+patentfda@agentmail.to?subject=Enterprise%20505b2%20Watchlist%20Inquiry">Enterprise Email</a>
         </div>
       </div>
@@ -244,7 +244,7 @@ SIGNIFOR (NDA 200677 · US7473761B2)
 var SNIPPETS={
   mcp:'uvx --from git+https://github.com/pjrpjr/patent-fda-breakout-oracle patent-fda-mcp',
   claude:'{\n  "mcpServers": {\n    "patent-fda-breakout": {\n      "command": "uvx",\n      "args": ["--from", "git+https://github.com/pjrpjr/patent-fda-breakout-oracle", "patent-fda-mcp"]\n    }\n  }\n}',
-  cli:'pip install git+https://github.com/pjrpjr/patent-fda-breakout-oracle.git@v1.1.0\npatent-fda-oracle patent --patent-id US8387612B2 --doe-margin 0.25\npatent-fda-oracle breakout --max-targets 5 --horizon-days 1095',
+  cli:'pip install git+https://github.com/pjrpjr/patent-fda-breakout-oracle.git@v1.1.1\npatent-fda-oracle patent --patent-id US8387612B2 --doe-margin 0.25\npatent-fda-oracle breakout --max-targets 5 --horizon-days 1095',
   x402:'# Tier-1 ($0.15) or Tier-2 ($2.50) Base Mainnet USDC x402:\ncurl -sS -X POST https://store-v2.206.189.67.53.sslip.io/use/patent_fda_breakout_oracle_live \\\n  -H "Content-Type: application/json" \\\n  -d \'{"inputs":{"mode":"patent_design_around","patent_id":"US8387612B2","doe_margin":0.25,"include_tsa":true}}\''
 };
 function setTab(k,btn){

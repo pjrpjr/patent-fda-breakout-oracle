@@ -28,7 +28,7 @@ from patent_fda_breakout.patent_design_around import (
 from patent_fda_breakout.patent_intel import decode_fda_exclusivity_code, extract_patent_intelligence
 
 SERVER_NAME = "patent-fda-breakout-oracle"
-SERVER_VERSION = "1.1.0"
+SERVER_VERSION = "1.1.1"
 MCP_PROTOCOL_VERSION = "2024-11-05"
 SUPPORTED_PROTOCOL_VERSIONS = ("2024-11-05", "2025-03-26", "2025-06-18")
 
