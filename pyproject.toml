@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "patent-fda-breakout-oracle"
+version = "1.0.0"
+description = "Zero-dependency exact-rational USPTO/EPO patent claim design-around verifier & FDA Orange Book sole-source monopoly breakout engine."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "pjrpjr"}]
+keywords = ["patent", "fda", "orange-book", "fto", "design-around", "uspto", "epo", "pharma", "x402"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Legal Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+
+[project.scripts]
+patent-fda-oracle = "patent_fda_breakout.cli:main"
+
+[project.urls]
+Homepage = "https://pjrpjr.github.io/patent-fda-breakout-oracle/"
+Repository = "https://github.com/pjrpjr/patent-fda-breakout-oracle"
+Issues = "https://github.com/pjrpjr/patent-fda-breakout-oracle/issues"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
