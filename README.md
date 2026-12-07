@@ -10,8 +10,8 @@ Zero-dependency pure Python 3 standard-library engine and Model Context Protocol
 3. **Live FDA Orange Book 3-Table Join + openFDA Competition Gap Detection**: Joins `products.txt`, `patent.txt`, and `exclusivity.txt` (`2,417` active Rx NDAs, `809` sole-source NDAs, `144` upcoming patent cliffs), decoding `NCE` / `ODE` / `PED` / `GAIN` / `CGT` statutory exclusivity guards to separate open 505(b)(2)/ANDA targets (`ADASUVE`, `VEREGEN`, `OMEGAVEN`, `SIGNIFOR`, `VIBATIV`) from exclusivity-gated targets (`DOPTELET` `ODE-548`).
 
 - **Live Portal**: https://pjrpjr.github.io/patent-fda-breakout-oracle/
-- **Tier-1 Live x402 API ($0.15/probe)**: https://store-v2.206.189.67.53.sslip.io/card/patent_fda_breakout_oracle_live
-- **Tier-2 Complete 505(b)(2) Sealed Dossier ($2.50/dossier)**: https://store-v2.206.189.67.53.sslip.io/card/patent_fda_505b2_breakout_dossier_live
+- **Tier-1 Live x402 API ($0.15/probe)**: https://bazaar.fastmesh.dev/card/patent_fda_breakout_oracle_live
+- **Tier-2 Complete 505(b)(2) Sealed Dossier ($2.50/dossier)**: https://bazaar.fastmesh.dev/card/patent_fda_505b2_breakout_dossier_live
 - **Enterprise Custom Watchlists ($1,500-$5,000)**: [Open Enterprise Watchlist Inquiry](https://github.com/pjrpjr/patent-fda-breakout-oracle/issues/new?template=enterprise-watchlist.yml) or email `w5gbs570gu+patentfda@agentmail.to`
 
 ## Install & MCP Quickstart
@@ -21,7 +21,7 @@ Zero-dependency pure Python 3 standard-library engine and Model Context Protocol
 uvx --from git+https://github.com/pjrpjr/patent-fda-breakout-oracle patent-fda-mcp
 
 # Or install CLI + MCP server
-pip install git+https://github.com/pjrpjr/patent-fda-breakout-oracle.git@v1.1.1
+pip install git+https://github.com/pjrpjr/patent-fda-breakout-oracle.git@v1.1.2
 ```
 
 ### Claude Desktop / Cursor / Codex (`mcpServers`)
@@ -73,7 +73,7 @@ patent-fda-oracle mcp --http 8080
 ## Live Base Mainnet USDC x402 API (Ed25519 + RFC-3161 Sealed)
 
 ```bash
-curl -sS -X POST https://store-v2.206.189.67.53.sslip.io/use/patent_fda_breakout_oracle_live \
+curl -sS -X POST https://bazaar.fastmesh.dev/x402/use/patent_fda_breakout_oracle_live \
   -H "Content-Type: application/json" \
   -d '{"inputs":{"mode":"patent_design_around","patent_id":"US8387612B2","doe_margin":0.25,"include_tsa":true}}'
 ```

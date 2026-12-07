@@ -87,7 +87,7 @@ pre.out{margin:14px 0 0;background:#10110F;color:#E7F3EC;border-radius:10px;padd
     <a class="brand" href="#top">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5" stroke="#10110F" stroke-width="1.6"/><path d="M7.5 12h9M12 7.5v9" stroke="#118453" stroke-width="1.8" stroke-linecap="round"/></svg>
       <span>Patent-FDA Breakout</span>
-      <span class="brand-tag">v1.1.1 MIT</span>
+      <span class="brand-tag">v1.1.2 MIT</span>
     </a>
     <div class="nav-links">
       <a class="nav-link" href="#cliffs">2026-2028 Cliffs</a>
@@ -96,7 +96,7 @@ pre.out{margin:14px 0 0;background:#10110F;color:#E7F3EC;border-radius:10px;padd
       <a class="nav-link" href="https://github.com/pjrpjr/patent-fda-breakout-oracle" target="_blank" rel="noopener">GitHub</a>
     </div>
     <div class="nav-ctas">
-      <a class="btn" href="https://store-v2.206.189.67.53.sslip.io/card/patent_fda_breakout_oracle_live" target="_blank" rel="noopener">x402 API</a>
+      <a class="btn" href="https://bazaar.fastmesh.dev/card/patent_fda_breakout_oracle_live" target="_blank" rel="noopener">x402 API</a>
       <a class="btn pri" href="https://github.com/pjrpjr/patent-fda-breakout-oracle/issues/new?template=enterprise-watchlist.yml" target="_blank" rel="noopener">Request Watchlist</a>
     </div>
   </div>
@@ -211,7 +211,7 @@ SIGNIFOR (NDA 200677 · US7473761B2)
         <h3>Sealed Dossiers &amp; Witness API</h3>
         <div style="font:600 26px/1.1 var(--mono)">$0.15 <span style="font-size:13px;color:var(--ink3)">probe</span> / $2.50 <span style="font-size:13px;color:var(--ink3)">dossier</span></div>
         <p style="color:var(--ink2);font-size:13.5px;margin:0">Tier-1 ($0.15): Single patent claim hitting-set + Ed25519/RFC-3161 witness.<br/>Tier-2 ($2.50): Full 505(b)(2) Orange Book + global family/citations + cross-node Merkle root + DigiCert/FreeTSA timestamp.</p>
-        <a class="btn acc" style="margin-top:auto" href="https://store-v2.206.189.67.53.sslip.io/card/patent_fda_breakout_oracle_live" target="_blank" rel="noopener">Invoke via Base USDC x402</a>
+        <a class="btn acc" style="margin-top:auto" href="https://bazaar.fastmesh.dev/card/patent_fda_breakout_oracle_live" target="_blank" rel="noopener">Invoke via Base USDC x402</a>
       </div>
       <div class="card">
         <div class="lab" style="color:var(--warn)">Tier 3 · Generic BD, CDMO &amp; IP Counsel</div>
@@ -233,7 +233,7 @@ SIGNIFOR (NDA 200677 · US7473761B2)
       <div><strong>Patent &amp; FDA Orange Book Breakout Oracle</strong> · MIT License · Base Mainnet x402 (<code>eip155:8453</code>)</div>
       <div style="display:flex;gap:16px;flex-wrap:wrap">
         <a href="https://github.com/pjrpjr/patent-fda-breakout-oracle" target="_blank" rel="noopener">Repository</a>
-        <a href="https://store-v2.206.189.67.53.sslip.io/.well-known/agent-card.json" target="_blank" rel="noopener">x402 Agent Card</a>
+        <a href="https://bazaar.fastmesh.dev/.well-known/agent-card.json" target="_blank" rel="noopener">x402 Agent Card</a>
         <a href="mailto:w5gbs570gu+patentfda@agentmail.to">w5gbs570gu+patentfda@agentmail.to</a>
       </div>
     </div>
@@ -244,8 +244,8 @@ SIGNIFOR (NDA 200677 · US7473761B2)
 var SNIPPETS={
   mcp:'uvx --from git+https://github.com/pjrpjr/patent-fda-breakout-oracle patent-fda-mcp',
   claude:'{\n  "mcpServers": {\n    "patent-fda-breakout": {\n      "command": "uvx",\n      "args": ["--from", "git+https://github.com/pjrpjr/patent-fda-breakout-oracle", "patent-fda-mcp"]\n    }\n  }\n}',
-  cli:'pip install git+https://github.com/pjrpjr/patent-fda-breakout-oracle.git@v1.1.1\npatent-fda-oracle patent --patent-id US8387612B2 --doe-margin 0.25\npatent-fda-oracle breakout --max-targets 5 --horizon-days 1095',
-  x402:'# Tier-1 ($0.15) or Tier-2 ($2.50) Base Mainnet USDC x402:\ncurl -sS -X POST https://store-v2.206.189.67.53.sslip.io/use/patent_fda_breakout_oracle_live \\\n  -H "Content-Type: application/json" \\\n  -d \'{"inputs":{"mode":"patent_design_around","patent_id":"US8387612B2","doe_margin":0.25,"include_tsa":true}}\''
+  cli:'pip install git+https://github.com/pjrpjr/patent-fda-breakout-oracle.git@v1.1.2\npatent-fda-oracle patent --patent-id US8387612B2 --doe-margin 0.25\npatent-fda-oracle breakout --max-targets 5 --horizon-days 1095',
+  x402:'# Tier-1 ($0.15) or Tier-2 ($2.50) Base Mainnet USDC x402:\ncurl -sS -X POST https://bazaar.fastmesh.dev/x402/use/patent_fda_breakout_oracle_live \\\n  -H "Content-Type: application/json" \\\n  -d \'{"inputs":{"mode":"patent_design_around","patent_id":"US8387612B2","doe_margin":0.25,"include_tsa":true}}\''
 };
 function setTab(k,btn){
   var el=document.getElementById("cmd_pre");

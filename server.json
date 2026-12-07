@@ -3,7 +3,7 @@
   "name": "io.github.pjrpjr/patent-fda-breakout-oracle",
   "title": "Patent & FDA Orange Book Breakout Oracle",
   "description": "Zero-dependency USPTO/EPO claim hitting-set FTO & FDA Orange Book 505(b)(2) cliff MCP server.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "websiteUrl": "https://pjrpjr.github.io/patent-fda-breakout-oracle/",
   "repository": {
     "url": "https://github.com/pjrpjr/patent-fda-breakout-oracle",
@@ -13,10 +13,24 @@
   "packages": [
     {
       "registryType": "oci",
-      "identifier": "ghcr.io/pjrpjr/patent-fda-breakout-oracle:1.1.1",
+      "identifier": "ghcr.io/pjrpjr/patent-fda-breakout-oracle:1.1.2",
       "transport": {
         "type": "stdio"
       }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bazaar.fastmesh.dev/x402/cards/patent_fda_505b2_breakout_actuator_v2/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://bazaar.fastmesh.dev/x402/cards/patent_fda_breakout_oracle_live/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://bazaar.fastmesh.dev/mcp"
     }
   ],
   "_meta": {
@@ -29,8 +43,8 @@
         "verify_custom_embodiment_fto",
         "generate_505b2_breakout_dossier"
       ],
-      "x402_paid_tier1": "https://store-v2.206.189.67.53.sslip.io/card/patent_fda_breakout_oracle_live",
-      "x402_paid_tier2": "https://store-v2.206.189.67.53.sslip.io/card/patent_fda_505b2_breakout_dossier_live"
+      "x402_paid_tier1": "https://bazaar.fastmesh.dev/card/patent_fda_breakout_oracle_live",
+      "x402_paid_tier2": "https://bazaar.fastmesh.dev/card/patent_fda_505b2_breakout_dossier_live"
     }
   }
 }

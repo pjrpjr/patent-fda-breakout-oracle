@@ -28,12 +28,12 @@ from patent_fda_breakout.patent_design_around import (
 from patent_fda_breakout.patent_intel import decode_fda_exclusivity_code, extract_patent_intelligence
 
 SERVER_NAME = "patent-fda-breakout-oracle"
-SERVER_VERSION = "1.1.1"
+SERVER_VERSION = "1.1.2"
 MCP_PROTOCOL_VERSION = "2024-11-05"
 SUPPORTED_PROTOCOL_VERSIONS = ("2024-11-05", "2025-03-26", "2025-06-18")
 
-X402_ENDPOINT_TIER1 = "https://store-v2.206.189.67.53.sslip.io/use/patent_fda_breakout_oracle_live"
-X402_ENDPOINT_TIER2 = "https://store-v2.206.189.67.53.sslip.io/use/patent_fda_505b2_breakout_dossier_live"
+X402_ENDPOINT_TIER1 = "https://bazaar.fastmesh.dev/x402/use/patent_fda_breakout_oracle_live"
+X402_ENDPOINT_TIER2 = "https://bazaar.fastmesh.dev/x402/use/patent_fda_505b2_breakout_dossier_live"
 ENTERPRISE_INTAKE_URL = "https://github.com/pjrpjr/patent-fda-breakout-oracle/issues/new?template=enterprise-watchlist.yml"
 
 TOOL_DEFINITIONS: List[Dict[str, Any]] = [
