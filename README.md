@@ -50,6 +50,13 @@ pip install git+https://github.com/pjrpjr/patent-fda-breakout-oracle.git@v1.1.1
 | `verify_custom_embodiment_fto` | All-Elements Rule formal verification of custom formulation/device specs (live or air-gapped HTML) |
 | `generate_505b2_breakout_dossier` | Combined 505(b)(2) / Paragraph IV executive brief + x402 Ed25519/RFC-3161/Merkle upgrade spec |
 
+### Glama MCP Server Listing & Online Inspector
+
+Inspect tools, quality metrics, and run interactive browser tests via [Glama MCP Server Directory (`pjrpjr/patent-fda-breakout-oracle`)](https://glama.ai/mcp/servers/pjrpjr/patent-fda-breakout-oracle) or Official MCP Registry (`io.github.pjrpjr/patent-fda-breakout-oracle`):
+
+- Browse all 4 MCP tool schemas and license/quality score directly on [Glama](https://glama.ai/mcp/servers/pjrpjr/patent-fda-breakout-oracle)
+- Test tools interactively in the browser with [Glama MCP Inspector](https://glama.ai/mcp/inspector) before local installation
+
 ## CLI Usage
 
 ```bash
